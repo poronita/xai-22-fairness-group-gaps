@@ -1,0 +1,30 @@
+[
+  {
+    "model": "skill only",
+    "group": 0,
+    "selected": 0.3256,
+    "true_positive_rate": 0.5985,
+    "false_positive_rate": 0.0557
+  },
+  {
+    "model": "skill only",
+    "group": 1,
+    "selected": 0.3394,
+    "true_positive_rate": 0.8016,
+    "false_positive_rate": 0.1718
+  },
+  {
+    "model": "skill + postcode",
+    "group": 0,
+    "selected": 0.4114,
+    "true_positive_rate": 0.7073,
+    "false_positive_rate": 0.1187
+  },
+  {
+    "model": "skill + postcode",
+    "group": 1,
+    "selected": 0.278,
+    "true_positive_rate": 0.7166,
+    "false_positive_rate": 0.1189
+  }
+]
